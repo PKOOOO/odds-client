@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "182528668659",
+    "project_id": "insights-app-2024",
+    "storage_bucket": "insights-app-2024.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:182528668659:android:e0845db5c1de5cf6211886",
+        "android_client_info": {
+          "package_name": "com.techfusion.daily_tips_central"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDVQnlPmP9P-QhfXCVxRD4ojf88T24NA8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
